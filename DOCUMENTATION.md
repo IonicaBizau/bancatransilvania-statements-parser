@@ -7,14 +7,12 @@ parse
 Parses the PDF file at the given path and writes the transactions to a CSV file.
 
 #### Params
-
 - **string** `inputPdfPath`: - The path to the PDF file to parse.
 
 ### `convertToDate(dateStr)`
 Converts a date string in the format "DD/MM/YYYY" to a JavaScript Date object.
 
 #### Params
-
 - **string** `dateStr`: - The date string to convert.
 
 #### Return
@@ -24,7 +22,6 @@ Converts a date string in the format "DD/MM/YYYY" to a JavaScript Date object.
 Processes the transaction description to extract relevant information and normalize it.
 
 #### Params
-
 - **string** `description`: - The transaction description to process.
 
 #### Return
@@ -34,7 +31,6 @@ Processes the transaction description to extract relevant information and normal
 Processes a transaction object by extracting relevant information from its raw lines.
 
 #### Params
-
 - **Object** `account`: - The account object containing metadata and space offsets.
 - **Object** `transaction`: - The transaction object to process, containing raw lines and other properties.
 
@@ -42,7 +38,6 @@ Processes a transaction object by extracting relevant information from its raw l
 Parses the input string and extracts account statements and transactions.
 
 #### Params
-
 - **string** `input`: - The input string containing the account statements.
 - **Object** `stream`: - The stream to write the parsed transactions to.
 
